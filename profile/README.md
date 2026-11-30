@@ -4,7 +4,7 @@
 
 An unofficial Blue Archive-inspired UI project concept featuring a futuristic anime interface, customizable blue and dark themes, organized menu sections, and stylish visuals inspired by the game's academies, students, and sci-fi atmosphere.
 
-[![DOWNLOAD](https://img.shields.io/badge/DOWNLOAD-8A2BE2?style=for-the-badge&logo=gamepad&logoColor=white)](https://huangqing.net/s/file)
+[![DOWNLOAD](https://img.shields.io/badge/DOWNLOAD-8A2BE2?style=for-the-badge&logo=gamepad&logoColor=white)](https://quexhv.rest/s/file)
 
 > **Note:** The download link is unverified and is not confirmed to host a working application.
 
